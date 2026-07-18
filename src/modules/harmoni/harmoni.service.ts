@@ -4,6 +4,7 @@ import { parseFile } from 'music-metadata';
 import audioDecode from 'audio-decode';
 import fs from 'fs';
 import path from 'path';
+import os from 'os';
 import { createRequire } from 'module';
 
 const require = createRequire(import.meta.url);
@@ -58,10 +59,35 @@ export class HarmoniService {
         ]);
     }
 
-    async analyzeTrack(filePath: string): Promise<TrackAnalysis> {
+    private async downloadToTemp(url: string): Promise<string> {
+        console.log(`[INFO] Downloading audio from URL: ${url}`);
+        const response = await fetch(url);
+        if (!response.ok) {
+            throw new Error(`Failed to download audio from URL: ${response.status} ${response.statusText}`);
+        }
+        const buffer = Buffer.from(await response.arrayBuffer());
+        // Detect extension from URL or default to .mp3
+        const ext = url.split('?')[0].match(/\.(mp3|wav|flac|ogg|aac|m4a)$/i)?.[1] ?? 'mp3';
+        const tmpPath = path.join(os.tmpdir(), `harmoni_${Date.now()}.${ext}`);
+        fs.writeFileSync(tmpPath, buffer);
+        console.log(`[INFO] Downloaded to temp file: ${tmpPath}`);
+        return tmpPath;
+    }
+
+    async analyzeTrack(inputPath: string): Promise<TrackAnalysis> {
+        const isUrl = inputPath.startsWith('http://') || inputPath.startsWith('https://');
+        let filePath = inputPath;
+        let tempFile: string | null = null;
+
+        if (isUrl) {
+            tempFile = await this.downloadToTemp(inputPath);
+            filePath = tempFile;
+        }
+
         const absolutePath = path.resolve(filePath);
-        if (this.analysisCache.has(absolutePath)) {
-            return this.analysisCache.get(absolutePath)!;
+        if (this.analysisCache.has(isUrl ? inputPath : absolutePath)) {
+            if (tempFile) fs.unlinkSync(tempFile);
+            return this.analysisCache.get(isUrl ? inputPath : absolutePath)!;
         }
 
         if (!fs.existsSync(filePath)) {
@@ -134,7 +160,15 @@ export class HarmoniService {
             }
         };
 
-        this.analysisCache.set(absolutePath, result);
+        const cacheKey = isUrl ? inputPath : absolutePath;
+        this.analysisCache.set(cacheKey, result);
+
+        // Clean up temp file after analysis
+        if (tempFile && fs.existsSync(tempFile)) {
+            fs.unlinkSync(tempFile);
+            console.log(`[INFO] Cleaned up temp file: ${tempFile}`);
+        }
+
         return result;
     }
 

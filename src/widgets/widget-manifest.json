@@ -1,0 +1,167 @@
+{
+    "version": "1.0.0",
+    "widgets": [
+        {
+            "uri": "/analyze-track",
+            "name": "Track Analysis",
+            "description": "Visual representation of track metadata, BPM, confidence, and musical attributes.",
+            "examples": [
+                {
+                    "name": "House Track Analysis",
+                    "description": "Typical results for a house music track",
+                    "data": {
+                        "success": true,
+                        "analysis": {
+                            "file": {
+                                "filename": "house_groove.mp3",
+                                "title": "Summer Groove",
+                                "artist": "DJ Sunset",
+                                "album": "Ibiza Hits",
+                                "year": 2026,
+                                "duration": 188.96,
+                                "bitrate": "320 kbps",
+                                "sampleRate": 44100
+                            },
+                            "rhythm": {
+                                "bpm": 124.0,
+                                "confidence": 3.82,
+                                "beatCount": 382
+                            }
+                        }
+                    }
+                }
+            ],
+            "tags": [
+                "music",
+                "bpm",
+                "analyzer"
+            ]
+        },
+        {
+            "uri": "/compare-songs",
+            "name": "Track Comparison",
+            "description": "Displays transition compatibility scores, tempo sliders, and AI transition verdicts side-by-side.",
+            "examples": [
+                {
+                    "name": "House vs Techno Compatibility",
+                    "description": "Compatibility report between two electronic music tracks",
+                    "data": {
+                        "success": true,
+                        "songA": {
+                            "file": {
+                                "filename": "house_groove.mp3",
+                                "title": "Summer Groove",
+                                "artist": "DJ Sunset",
+                                "album": "Ibiza Hits",
+                                "year": 2026,
+                                "duration": 188.96,
+                                "bitrate": "320 kbps",
+                                "sampleRate": 44100
+                            },
+                            "rhythm": {
+                                "bpm": 124.0,
+                                "confidence": 3.82,
+                                "beatCount": 382
+                            }
+                        },
+                        "songB": {
+                            "file": {
+                                "filename": "techno_pulse.mp3",
+                                "title": "Acid Pulse",
+                                "artist": "Volt",
+                                "album": "Berlin Sessions",
+                                "year": 2025,
+                                "duration": 240.5,
+                                "bitrate": "320 kbps",
+                                "sampleRate": 44100
+                            },
+                            "rhythm": {
+                                "bpm": 127.5,
+                                "confidence": 4.12,
+                                "beatCount": 510
+                            }
+                        },
+                        "compatibility": {
+                            "score": 82,
+                            "bpmDifference": 3.5,
+                            "durationDifference": 51.54,
+                            "beatDifference": 128,
+                            "reasons": [
+                                "Tempo is reasonably close.",
+                                "Camelot key is harmonically compatible (8A to 9A)."
+                            ]
+                        },
+                        "aiExplanation": "These tracks mix very well. A gradual 3.5 BPM speedup of Summer Groove over 16 bars will align them perfectly. Introduce Acid Pulse on the drop for maximum impact."
+                    }
+                }
+            ],
+            "tags": [
+                "mix",
+                "compare",
+                "compatibility"
+            ]
+        },
+        {
+            "uri": "/generate-set-order",
+            "name": "Set Timeline",
+            "description": "Chronological set timeline displaying sorted track progression, transition details, and AI narrative walkthrough.",
+            "examples": [
+                {
+                    "name": "3-Track Set List",
+                    "description": "Sorted set list showing energy building order",
+                    "data": {
+                        "success": true,
+                        "playlist": [
+                            {
+                                "title": "Summer Groove",
+                                "artist": "DJ Sunset",
+                                "bpm": 124.0,
+                                "duration": 188.96,
+                                "filePath": "house_groove.mp3"
+                            },
+                            {
+                                "title": "Acid Pulse",
+                                "artist": "Volt",
+                                "bpm": 127.5,
+                                "duration": 240.5,
+                                "filePath": "techno_pulse.mp3"
+                            },
+                            {
+                                "title": "Deep Space",
+                                "artist": "Nebula",
+                                "bpm": 128.0,
+                                "duration": 300.0,
+                                "filePath": "deep_space.mp3"
+                            }
+                        ],
+                        "transitions": [
+                            {
+                                "score": 82,
+                                "bpmDifference": 3.5,
+                                "reasons": [
+                                    "Tempo is reasonably close.",
+                                    "Keys are harmonically compatible."
+                                ]
+                            },
+                            {
+                                "score": 95,
+                                "bpmDifference": 0.5,
+                                "reasons": [
+                                    "Extremely close tempos.",
+                                    "Identical keys."
+                                ]
+                            }
+                        ],
+                        "setNarrative": "Start with the breezy Summer Groove to warm up the floor at 124 BPM. Smoothly pitch up and transition into the energetic Acid Pulse. Finish the peak section at 128 BPM with Nebula's deep melodic synths."
+                    }
+                }
+            ],
+            "tags": [
+                "setlist",
+                "playlist",
+                "timeline"
+            ]
+        }
+    ],
+    "generatedAt": "2026-07-18T10:43:00.000Z"
+}

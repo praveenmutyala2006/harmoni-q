@@ -1,0 +1,481 @@
+Total log items: 201
+
+--- ITEM 1 ---
+Timestamp: 2026-07-18T04:44:25.139Z
+Source: server
+Direction: None
+Method: None
+Message: Tool registered: generate_set_order
+Level: info
+
+--- ITEM 2 ---
+Timestamp: 2026-07-18T04:44:25.140Z
+Source: server
+Direction: None
+Method: None
+Message: Prompt registered: explain_mix
+Level: info
+
+--- ITEM 3 ---
+Timestamp: 2026-07-18T04:44:25.140Z
+Source: server
+Direction: None
+Method: None
+Message: Prompt registered: set_narrative
+Level: info
+
+--- ITEM 4 ---
+Timestamp: 2026-07-18T04:44:25.140Z
+Source: server
+Direction: None
+Method: None
+Message: Resource registered: harmoni://dj-handbook
+Level: info
+
+--- ITEM 5 ---
+Timestamp: 2026-07-18T04:44:25.140Z
+Source: server
+Direction: None
+Method: None
+Message: Resource registered: harmoni://genre-bpm-standards
+Level: info
+
+--- ITEM 6 ---
+Timestamp: 2026-07-18T04:44:25.145Z
+Source: server
+Direction: None
+Method: None
+Message: Resource registered: health://checks
+Level: info
+
+--- ITEM 7 ---
+Timestamp: 2026-07-18T04:44:25.145Z
+Source: server
+Direction: None
+Method: None
+Message: ✅ Health checks resource registered
+Level: info
+
+--- ITEM 8 ---
+Timestamp: 2026-07-18T04:44:25.154Z
+Source: server
+Direction: None
+Method: None
+Message: Resource registered: widget://examples
+Level: info
+
+--- ITEM 9 ---
+Timestamp: 2026-07-18T04:44:25.154Z
+Source: server
+Direction: None
+Method: None
+Message: Widget examples resource registered
+Level: info
+
+--- ITEM 10 ---
+Timestamp: 2026-07-18T04:44:25.154Z
+Source: server
+Direction: None
+Method: None
+Message: ✅ Application initialized with 3 tools, 2 resources, 2 prompts
+Level: info
+
+--- ITEM 11 ---
+Timestamp: 2026-07-18T04:44:25.155Z
+Source: server
+Direction: None
+Method: None
+Message: [Widget Registry] Loaded 3 widget(s) from manifest
+Level: info
+
+--- ITEM 12 ---
+Timestamp: 2026-07-18T04:44:25.156Z
+Source: server
+Direction: None
+Method: None
+Message: harmoni-q-planner started successfully (STDIO transport)
+Level: info
+
+--- ITEM 13 ---
+Timestamp: 2026-07-18T04:44:25.156Z
+Source: server
+Direction: None
+Method: None
+Message: ✨ Mode: OPENAI (via NITROSTACK_APP_MODE)
+Level: info
+
+--- ITEM 14 ---
+Timestamp: 2026-07-18T04:44:53.074Z
+Source: server
+Direction: None
+Method: None
+Message: Tool registered: analyze_track
+Level: info
+
+--- ITEM 15 ---
+Timestamp: 2026-07-18T04:44:53.076Z
+Source: server
+Direction: None
+Method: None
+Message: Tool registered: compare_songs
+Level: info
+
+--- ITEM 16 ---
+Timestamp: 2026-07-18T04:44:53.076Z
+Source: server
+Direction: None
+Method: None
+Message: Tool registered: generate_set_order
+Level: info
+
+--- ITEM 17 ---
+Timestamp: 2026-07-18T04:44:53.076Z
+Source: server
+Direction: None
+Method: None
+Message: Prompt registered: explain_mix
+Level: info
+
+--- ITEM 18 ---
+Timestamp: 2026-07-18T04:44:53.076Z
+Source: server
+Direction: None
+Method: None
+Message: Prompt registered: set_narrative
+Level: info
+
+--- ITEM 19 ---
+Timestamp: 2026-07-18T04:44:53.077Z
+Source: server
+Direction: None
+Method: None
+Message: Resource registered: harmoni://dj-handbook
+Level: info
+
+--- ITEM 20 ---
+Timestamp: 2026-07-18T04:44:53.077Z
+Source: server
+Direction: None
+Method: None
+Message: Resource registered: harmoni://genre-bpm-standards
+Level: info
+
+--- ITEM 21 ---
+Timestamp: 2026-07-18T04:44:53.082Z
+Source: server
+Direction: None
+Method: None
+Message: Resource registered: health://checks
+Level: info
+
+--- ITEM 22 ---
+Timestamp: 2026-07-18T04:44:53.082Z
+Source: server
+Direction: None
+Method: None
+Message: ✅ Health checks resource registered
+Level: info
+
+--- ITEM 23 ---
+Timestamp: 2026-07-18T04:44:53.097Z
+Source: server
+Direction: None
+Method: None
+Message: [Widget Registry] Loaded 3 widget(s) from manifest
+Level: info
+
+--- ITEM 24 ---
+Timestamp: 2026-07-18T04:44:53.097Z
+Source: server
+Direction: None
+Method: None
+Message: Resource registered: widget://examples
+Level: info
+
+--- ITEM 25 ---
+Timestamp: 2026-07-18T04:44:53.097Z
+Source: server
+Direction: None
+Method: None
+Message: Widget examples resource registered
+Level: info
+
+--- ITEM 26 ---
+Timestamp: 2026-07-18T04:44:53.097Z
+Source: server
+Direction: None
+Method: None
+Message: ✅ Application initialized with 3 tools, 2 resources, 2 prompts
+Level: info
+
+--- ITEM 27 ---
+Timestamp: 2026-07-18T04:44:53.099Z
+Source: server
+Direction: None
+Method: None
+Message: harmoni-q-planner started successfully (STDIO transport)
+Level: info
+
+--- ITEM 28 ---
+Timestamp: 2026-07-18T04:44:53.099Z
+Source: server
+Direction: None
+Method: None
+Message: ✨ Mode: OPENAI (via NITROSTACK_APP_MODE)
+Level: info
+
+--- ITEM 29 ---
+Timestamp: 2026-07-18T04:45:37.275Z
+Source: server
+Direction: None
+Method: None
+Message: Tool registered: analyze_track
+Level: info
+
+--- ITEM 30 ---
+Timestamp: 2026-07-18T04:45:37.277Z
+Source: server
+Direction: None
+Method: None
+Message: Tool registered: compare_songs
+Level: info
+
+--- ITEM 31 ---
+Timestamp: 2026-07-18T04:45:37.277Z
+Source: server
+Direction: None
+Method: None
+Message: Tool registered: generate_set_order
+Level: info
+
+--- ITEM 32 ---
+Timestamp: 2026-07-18T04:45:37.277Z
+Source: server
+Direction: None
+Method: None
+Message: Prompt registered: explain_mix
+Level: info
+
+--- ITEM 33 ---
+Timestamp: 2026-07-18T04:45:37.277Z
+Source: server
+Direction: None
+Method: None
+Message: Prompt registered: set_narrative
+Level: info
+
+--- ITEM 34 ---
+Timestamp: 2026-07-18T04:45:37.278Z
+Source: server
+Direction: None
+Method: None
+Message: Resource registered: harmoni://dj-handbook
+Level: info
+
+--- ITEM 35 ---
+Timestamp: 2026-07-18T04:45:37.278Z
+Source: server
+Direction: None
+Method: None
+Message: Resource registered: harmoni://genre-bpm-standards
+Level: info
+
+--- ITEM 36 ---
+Timestamp: 2026-07-18T04:45:37.283Z
+Source: server
+Direction: None
+Method: None
+Message: Resource registered: health://checks
+Level: info
+
+--- ITEM 37 ---
+Timestamp: 2026-07-18T04:45:37.283Z
+Source: server
+Direction: None
+Method: None
+Message: ✅ Health checks resource registered
+Level: info
+
+--- ITEM 38 ---
+Timestamp: 2026-07-18T04:45:37.292Z
+Source: server
+Direction: None
+Method: None
+Message: Resource registered: widget://examples
+Level: info
+
+--- ITEM 39 ---
+Timestamp: 2026-07-18T04:45:37.293Z
+Source: server
+Direction: None
+Method: None
+Message: [Widget Registry] Loaded 3 widget(s) from manifest
+Level: info
+
+--- ITEM 40 ---
+Timestamp: 2026-07-18T04:45:37.293Z
+Source: server
+Direction: None
+Method: None
+Message: Widget examples resource registered
+Level: info
+
+--- ITEM 41 ---
+Timestamp: 2026-07-18T04:45:37.293Z
+Source: server
+Direction: None
+Method: None
+Message: ✅ Application initialized with 3 tools, 2 resources, 2 prompts
+Level: info
+
+--- ITEM 42 ---
+Timestamp: 2026-07-18T04:45:37.295Z
+Source: server
+Direction: None
+Method: None
+Message: harmoni-q-planner started successfully (STDIO transport)
+Level: info
+
+--- ITEM 43 ---
+Timestamp: 2026-07-18T04:45:37.295Z
+Source: server
+Direction: None
+Method: None
+Message: ✨ Mode: OPENAI (via NITROSTACK_APP_MODE)
+Level: info
+
+--- ITEM 44 ---
+Timestamp: 2026-07-18T04:45:50.142Z
+Source: server
+Direction: None
+Method: None
+Message: Analyzing track: C:/Users/LENOVO/OneDrive/Documents/NitroStackHackathonTesting/songs/test.mp3
+Level: info
+
+--- ITEM 45 ---
+Timestamp: 2026-07-18T04:46:06.546Z
+Source: server
+Direction: None
+Method: None
+Message: Comparing track A (C:/Users/LENOVO/OneDrive/Documents/NitroStackHackathonTesting/songs/test.mp3) and B (C:/Users/LENOVO/OneDrive/Documents/NitroStackHackathonTesting/songs/test2.mp3)
+Level: info
+
+--- ITEM 46 ---
+Timestamp: 2026-07-18T04:46:27.176Z
+Source: server
+Direction: None
+Method: None
+Message: Tool registered: analyze_track
+Level: info
+
+--- ITEM 47 ---
+Timestamp: 2026-07-18T04:46:27.178Z
+Source: server
+Direction: None
+Method: None
+Message: Tool registered: compare_songs
+Level: info
+
+--- ITEM 48 ---
+Timestamp: 2026-07-18T04:46:27.178Z
+Source: server
+Direction: None
+Method: None
+Message: Tool registered: generate_set_order
+Level: info
+
+--- ITEM 49 ---
+Timestamp: 2026-07-18T04:46:27.178Z
+Source: server
+Direction: None
+Method: None
+Message: Prompt registered: explain_mix
+Level: info
+
+--- ITEM 50 ---
+Timestamp: 2026-07-18T04:46:27.178Z
+Source: server
+Direction: None
+Method: None
+Message: Prompt registered: set_narrative
+Level: info
+
+--- ITEM 51 ---
+Timestamp: 2026-07-18T04:46:27.179Z
+Source: server
+Direction: None
+Method: None
+Message: Resource registered: harmoni://dj-handbook
+Level: info
+
+--- ITEM 52 ---
+Timestamp: 2026-07-18T04:46:27.179Z
+Source: server
+Direction: None
+Method: None
+Message: Resource registered: harmoni://genre-bpm-standards
+Level: info
+
+--- ITEM 53 ---
+Timestamp: 2026-07-18T04:46:27.183Z
+Source: server
+Direction: None
+Method: None
+Message: Resource registered: health://checks
+Level: info
+
+--- ITEM 54 ---
+Timestamp: 2026-07-18T04:46:27.183Z
+Source: server
+Direction: None
+Method: None
+Message: ✅ Health checks resource registered
+Level: info
+
+--- ITEM 55 ---
+Timestamp: 2026-07-18T04:46:27.192Z
+Source: server
+Direction: None
+Method: None
+Message: [Widget Registry] Loaded 3 widget(s) from manifest
+Level: info
+
+--- ITEM 56 ---
+Timestamp: 2026-07-18T04:46:27.192Z
+Source: server
+Direction: None
+Method: None
+Message: Resource registered: widget://examples
+Level: info
+
+--- ITEM 57 ---
+Timestamp: 2026-07-18T04:46:27.192Z
+Source: server
+Direction: None
+Method: None
+Message: Widget examples resource registered
+Level: info
+
+--- ITEM 58 ---
+Timestamp: 2026-07-18T04:46:27.192Z
+Source: server
+Direction: None
+Method: None
+Message: ✅ Application initialized with 3 tools, 2 resources, 2 prompts
+Level: info
+
+--- ITEM 59 ---
+Timestamp: 2026-07-18T04:46:27.194Z
+Source: server
+Direction: None
+Method: None
+Message: harmoni-q-planner started successfully (STDIO transport)
+Level: info
+
+--- ITEM 60 ---
+Timestamp: 2026-07-18T04:46:27.194Z
+Source: server
+Direction: None
+Method: None
+Message: ✨ Mode: OPENAI (via NITROSTACK_APP_MODE)
+Level: info

@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+src/widgets/node_modules/
+
+# Build outputs
+dist/
+src/widgets/out/
+src/widgets/.next/
+
+# Environment variables (NEVER commit API keys!)
+.env
+.env.local
+.env.*.local
+
+# Test files
+test_compare.ts
+test_tool_directly.ts
+test_gemini.ts
+list_models.ts
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db

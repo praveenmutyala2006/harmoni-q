@@ -1,0 +1,43 @@
+{
+  "name": "harmoni-q",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "AI-powered MCP server that analyzes songs, evaluates DJ compatibility, and generates intelligent transition recommendations using audio analysis and LLM reasoning.",
+  "scripts": {
+    "dev": "nitrostack-cli dev",
+    "build": "nitrostack-cli build",
+    "start": "npm run build && nitrostack-cli start",
+    "start:prod": "nitrostack-cli start",
+    "upgrade": "nitrostack-cli upgrade",
+    "install:all": "nitrostack-cli install",
+    "widget": "npm --prefix src/widgets"
+  },
+  "keywords": [
+    "nitrostack",
+    "mcp",
+    "pizza",
+    "map",
+    "widgets"
+  ],
+  "author": "Praveen Mutyala",
+  "license": "MIT",
+  "dependencies": {
+    "@google/genai": "^2.12.0",
+    "@modelcontextprotocol/ext-apps": ">=0.1.0",
+    "@nitrostack/core": "^1.0.13",
+    "audio-decode": "^4.0.0",
+    "dotenv": "^16.3.1",
+    "essentia.js": "^0.1.3",
+    "music-metadata": "^11.14.0",
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "@nitrostack/cli": "^1.0.14",
+    "@types/node": "^22.10.0",
+    "typescript": "^5.3.3"
+  },
+  "nitrostack": {
+    "skillsVersion": "1.0.0"
+  }
+}
